@@ -1,33 +1,18 @@
-# Application de Gestion Gasoil (GasoilManager)
+# GasoilManager
 
-## Description
-Application web complète pour la gestion de consommation de gasoil, flotte de véhicules et statistiques.
+Application web de gestion de la consommation de gasoil et de la flotte de véhicules (PFA, ENSA Fès).
 
-## Architecture
-- **Frontend**: HTML5, CSS3 (Design Premium), JavaScript Vanilla.
-- **Backend**: Spring Boot 3, Java 17.
-- **Base de Données**: Microsoft SQL Server.
+## Technologies
 
-## Installation
+HTML, CSS, JavaScript, Node.js, Express, SQL Server
 
-### 1. Frontend
-Ouvrez simplement le fichier `frontend/index.html` dans votre navigateur.
-L'interface est entièrement fonctionnelle avec des données de démonstration (Mock) si le backend n'est pas lancé.
+## Lancer le projet
 
-### 2. Backend (Spring Boot)
-1. Assurez-vous d'avoir Java 17 et Maven installés.
-2. Configurez votre base de données SQL Server et mettez à jour `backend/src/main/resources/application.properties`.
-3. Lancez l'application :
-   ```bash
-   cd backend
-   mvn spring-boot:run
-   ```
+1. `npm install`
+2. Créer un fichier `.env` avec `DB_USER`, `DB_PASS`, `DB_SERVER`, `DB_NAME`
+3. `node server.js`
+4. Ouvrir `index.html` dans le navigateur
 
-## Fonctionnalités
-- **Calculateur**: Calcul automatique (Standard & Frigo) et détection des dépassements.
-- **Flotte**: Liste des véhicules avec recherche.
-- **Tableau de bord**: Graphiques et KPIs en temps réel.
-- **Export**: Options d'export CSV.
+## Auteur
 
-## Design
-L'interface utilise un design "Glassmorphism" sombre avec des animations fluides pour une expérience utilisateur premium.
+Badr.eddine Rafik
