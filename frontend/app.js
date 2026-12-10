@@ -1,8 +1,3 @@
-/**
- * Gasoil Management App
- * Logic for Calculator, Fleet, Dashboard, and Export
- */
-
 const API_URL = 'http://localhost:3000/api';
 
 // --- State Management ---
@@ -820,7 +815,7 @@ function renderSettings() {
 
             <div style="margin-top: 3rem; text-align: center;">
                 <p style="color: var(--text-muted); font-size: 0.8rem;">Gasoil Manager v1.0.0</p>
-                <p style="color: var(--text-muted); font-size: 0.8rem;">Support : support@gasoil-manager.com</p>
+                <p style="color: var(--text-muted); font-size: 0.8rem;">Support : rk.badreddine@gmail.com</p>
             </div>
         </div>
         

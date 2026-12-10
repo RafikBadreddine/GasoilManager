@@ -31,10 +31,8 @@ body {
     background-attachment: fixed;
     color: var(--text-main);
     overflow: hidden;
-    /* App-like feel */
 }
 
-/* Overlay for readability over background image */
 body::before {
     content: '';
     position: absolute;
@@ -52,7 +50,6 @@ body::before {
     width: 100vw;
 }
 
-/* Sidebar */
 .sidebar {
     width: 280px;
     background: var(--bg-card);
